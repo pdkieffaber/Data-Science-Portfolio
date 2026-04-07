@@ -1,0 +1,193 @@
+---
+title: "Data Science Portfolio Assignment"
+author: "Data Science for the Psychological Sciences"
+date: "Due: 05/04/2026"
+output: html_document
+---
+
+# Overview
+
+For this project, you will create a data science portfolio in **R Markdown** using your dataset selected earlier in the course. Your portfolio should demonstrate your ability to ask meaningful questions, clean and summarize data, apply several common statistical and data science methods, visualize results, and interpret findings clearly.
+
+Your portfolio should read like a short analytical report for an educated audience. It should combine code, output, visualizations, and written interpretation in a clear and organized way.
+
+# Purpose
+
+The goal of this assignment is to help you practice the full workflow of introductory data science:
+
+- defining a research question
+- preparing and exploring data
+- choosing appropriate methods
+- visualizing results
+- interpreting findings
+- communicating results clearly in a reproducible document
+
+# Main Task
+
+Using the dataset you selected at the beginning of class, create an R Markdown document that addresses a **broad research question** related to your data.
+
+Your portfolio must include:
+
+1. an introduction
+2. a data summary / exploratory analysis section
+3. a correlation or regression analysis
+4. a t-test or ANOVA
+5. a logistic regression
+6. a cluster analysis
+7. a final discussion
+
+Each analysis section must include:
+
+- a **specific question**
+- the **analysis**
+- at least one **relevant visualization**
+- a brief **interpretation**
+
+**Note** You do not need to follow the order specified in the instructions.  For example, you might decide to use a cluster analysis to identify natural groupings of observations (participants) in the data, then use t-test/ANOVA to compare those groupings on some other variable, or use logistic regression to predict cluster membership from other variables in the data.
+
+### Example broad questions
+
+- What factors are associated with housing prices?
+- What variables are related to student success or retention?
+- What predicts customer churn or purchasing behavior?
+- How do health indicators differ across groups, and which variables best predict risk?
+- Are there meaningful subgroups or profiles in this dataset?
+
+# General Expectations
+
+## Writing
+
+Your writing should be:
+
+- clear
+- concise
+- organized
+- understandable to a reader who has taken an introductory data science course
+
+You do not need highly technical language, but you should use statistical terms correctly.
+
+## Code
+
+Your code should be:
+
+- readable
+- clearly organized by section
+- reproducible
+- appropriately commented where needed
+
+## Visualizations
+
+Every analysis must include sufficient visualization.
+
+Visualizations should:
+
+- be clearly labeled
+- include informative titles and axis labels
+- match the question being addressed
+- help the reader understand the results
+
+Avoid including plots only because they are easy to generate. Each plot should serve a purpose.
+
+## Interpretation
+
+For each analysis:
+
+- state the question first
+- present the method and output
+- interpret the results in context
+
+Do not leave the reader to infer the meaning of output tables on their own.
+
+# Dataset and Variable Guidance
+
+## Dataset
+
+- Use one dataset throughout, or
+- multiple related datasets if they are related and combining them is justified.
+
+## Variables 
+
+Identify:
+
+- at least 4 to 6 key variables early in the report
+- at least one quantitative outcome
+- at least one grouping variable
+- at least one binary variable for logistic regression
+
+If the dataset does not naturally contain a binary outcome, create one. Just be sure to describe how you did it and why.
+
+## Cluster analysis guidelines
+
+- select a reasonable subset of variables
+- explain why those variables were chosen
+- standardize quantitative variables before clustering when appropriate
+
+# Submission Requirements
+
+Submit:
+
+- the completed `.Rmd` file
+- the knitted output (`.html` file)
+- the raw .csv file (if too large, be sure to provide a link to the data)
+
+File names should follow this format:
+
+`LastName_FirstName_Portfolio.Rmd`
+
+`LastName_FirstName_Portfolio.html`
+
+# Grading Rubric
+
+## 1. Introduction and research question — 5 points
+
+- 5: Clear, focused, well-motivated broad research question; strong context and purpose
+- 3-4: Adequate context and question, but somewhat broad or underdeveloped
+- 0-2: Unclear topic, weak motivation, or missing key elements
+
+## 2. Data summary / exploratory analysis — 5 points
+
+- 5: Clear description of dataset, variables, cleaning, descriptive summaries, and useful visualizations
+- 3-4: Basic summary present but limited in depth or clarity
+- 0-2: Incomplete or unclear summary of the data
+
+## 3. Correlation or regression — 5 points
+
+- 5: Appropriate method, clear question, correct interpretation, useful visualization
+- 3-4: Mostly correct but limited interpretation or weak justification
+- 0-2: Inappropriate, incorrect, or poorly explained analysis
+
+## 4. t-test or ANOVA — 5 points
+
+- 5: Appropriate method, clear comparison, correct interpretation, useful visualization
+- 3-4: Mostly correct but incomplete or unclear
+- 0-2: Major problems in method or interpretation
+
+## 5. Logistic regression — 5 points
+
+- 5: Correct use of binary outcome, well-explained model, clear interpretation, useful visualization
+- 3-4: Mostly correct but some confusion in setup or interpretation
+- 0-2: Major errors or unclear implementation
+
+## 6. Cluster analysis — 5 points
+
+- 5: Reasonable variable selection, appropriate clustering approach, thoughtful interpretation, useful visualization
+- 3-4: Basic clustering completed but interpretation is weak or method insufficiently justified
+- 0-2: Clustering unclear, inappropriate, or uninterpretable
+
+## 7. Discussion and synthesis — 5 points
+
+- 5: Strong synthesis across analyses, thoughtful conclusions, limitations and future directions included
+- 3-4: Adequate summary but limited synthesis
+- 0-2: Mostly repetitive or incomplete discussion
+
+## 8. Visualizations — 10 points
+
+- 8-10: Clear, relevant, well-labeled, and informative throughout
+- 4-7: Generally useful but inconsistent quality
+- 0-3: Minimal, unclear, or poorly labeled
+
+## 9. Code, organization, and reproducibility — 5 points
+
+- 5: Well-organized, readable, reproducible document
+- 3-4: Mostly clear, minor issues
+- 0-2: Disorganized or not reproducible

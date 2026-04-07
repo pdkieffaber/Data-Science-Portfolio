@@ -1,0 +1,205 @@
+---
+title: "Data Science Portfolio"
+author: "Your Name"
+date: "`r Sys.Date()`"
+output: html_document
+---
+
+```{r setup, include=FALSE}
+knitr::opts_chunk$set(echo = TRUE, warning = FALSE, message = FALSE)
+library(tidyverse)
+```
+
+**Note** All instructions/guidance, including this note, should be removed from the version of this document you turn in.
+
+# Title
+
+Give your portfolio a clear and informative title.
+
+# Introduction
+
+Write a roughly one-page introduction to your broad research question.
+
+Include:
+
+- the topic area
+- why it is interesting or important
+- the dataset(s) you are using
+- your broad research question
+- a brief preview of the analyses you will present
+
+# Data and Exploratory Summary
+
+## Specific Question
+
+State the question for this section. For example:
+
+> What does the dataset look like, and what are the main patterns in the variables of interest?
+
+## Dataset Description
+
+Describe:
+
+- where the data came from
+- number of observations and variables
+- key variables used in the portfolio
+- variable types
+- missing data issues
+- any cleaning or recoding steps
+
+## Code and Results
+
+```{r}
+# Import your data here
+# data <- read_csv("your_file.csv")
+
+# Add code for cleaning, summaries, and initial exploration
+```
+
+## Visualizations
+
+```{r}
+# Add at least one useful visualization for your exploratory analysis
+```
+
+### Suggested outputs
+
+- summary table
+- counts/frequencies
+- means/medians/standard deviations
+- histograms
+- bar charts
+- boxplots
+- scatterplots
+- missingness summary
+
+## Interpretation
+
+Write a brief interpretation of the main patterns you found.
+
+# Analysis 1: Correlation or Regression
+
+## Specific Question
+
+State the specific question for this analysis.
+
+## Why this method?
+
+Briefly explain why correlation or regression is appropriate for your question.
+
+## Code and Results
+
+```{r}
+# Add your correlation or regression analysis here
+```
+
+## Visualization
+
+```{r}
+# Add at least one relevant visualization
+```
+
+## Interpretation
+
+Briefly interpret the results in plain language.
+
+# Analysis 2: t-test or ANOVA
+
+## Specific Question
+
+State the specific question for this analysis.
+
+## Why this method?
+
+Briefly explain why a t-test or ANOVA is appropriate for your question.
+
+## Code and Results
+
+```{r}
+# Add your t-test or ANOVA here
+```
+
+## Visualization
+
+```{r}
+# Add at least one relevant visualization
+```
+
+## Interpretation
+
+Briefly interpret the results in plain language.
+
+# Analysis 3: Logistic Regression
+
+## Specific Question
+
+State the specific question for this analysis.
+
+## Why this method?
+
+Briefly explain why logistic regression is appropriate for your question.
+
+## Binary Outcome
+
+Clearly define your binary outcome variable. If you created it from another variable, explain how.
+
+## Code and Results
+
+```{r}
+# Add your logistic regression here
+```
+
+## Visualization
+
+```{r}
+# Add at least one relevant visualization
+```
+
+## Interpretation
+
+Briefly interpret the results in plain language.
+
+# Analysis 4: Cluster Analysis
+
+## Specific Question
+
+State the specific question for this analysis.
+
+## Why this method?
+
+Briefly explain why cluster analysis is appropriate for your question.
+
+## Variable Selection
+
+List the variables used for clustering and explain why you chose them.
+
+## Code and Results
+
+```{r}
+# Add your clustering code here
+# Remember to scale variables if appropriate
+```
+
+## Visualization
+
+```{r}
+# Add at least one relevant visualization
+```
+
+## Interpretation
+
+Describe what the clusters appear to represent and whether they seem meaningful.
+
+# Discussion
+
+Write a ~1 page discussion that:
+
+- summarizes the major findings across analyses
+- connects the findings back to your broad research question
+- discusses whether the analyses told a consistent story
+- notes important limitations
+- suggests one or two future directions or next questions
+
+# References (optional)
+
+Include references here if you used any outside sources.
